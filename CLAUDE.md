@@ -15,7 +15,7 @@ Redesign of https://puddletownsquares.org (currently WordPress.com) as a single 
 - Dropped stale pages: 2016 Rain Festival, 2018 convention, History, Archive Project, Resources (old bylaws/budgets).
 - Assets copied off WP; logo, banner and 6-photo grid added to the page; membership PDF now served locally.
 - Steve confirmed (2026-12-01): a class series is in progress, no next series scheduled; the club teaches Mainstream (not SSD) and Wednesday is "Mainstream"; Motivate to Seattle PDF is historic, dropped.
-- Design: club blue + rainbow stripe, Big Shoulders Display + Atkinson Hyperlegible, SVG hero of a squared set in a puddle.
+- Design: club blue + rainbow stripe, Big Shoulders Display + Atkinson Hyperlegible. Hero is headline + class card; the earlier animated SVG square was dropped as off-brand.
 
 ## Open questions for Steve
 - Keep History / Archive Project as an archive page?

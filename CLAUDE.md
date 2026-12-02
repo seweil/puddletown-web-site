@@ -4,7 +4,7 @@ Redesign of https://puddletownsquares.org (currently WordPress.com) as a single 
 
 ## Files
 - `index.html` — whole site, no build step. Class info lives between the `UPDATE HERE` comments.
-- `CNAME` — custom domain for GitHub Pages.
+- `CNAME` — removed during development so the github.io preview doesn't redirect to the WP domain. Re-add (one line: `puddletownsquares.org`) at launch.
 - `README.md` — update/deploy notes.
 - `img/` — boot mark (cropped from logo; header + favicon), `dance-night.jpg` banner, `photo-1..6.jpg` (resized to 1000px from the WP gallery).
 - `files/` — membership-renewal-form-2026.pdf.
@@ -24,4 +24,5 @@ Redesign of https://puddletownsquares.org (currently WordPress.com) as a single 
 - Export the WordPress.com email subscriber list (old Contact page was a subscribe form; new page uses a mailto link).
 - Older gallery photos are only in the gitignored `wp-archive/`. For a fuller backup, use WP admin > Tools > Export > media.
 - Optionally embed the Google Calendar iframe (calendar id vcutug1bk83trptiebg9fqf7do@group.calendar.google.com).
-- Enable GitHub Pages, test on the github.io URL, then point DNS (check where the domain is registered).
+- Dev preview: https://seweil.github.io/puddletown-web-site/ (Pages from `main` root, repo github.com/seweil/puddletown-web-site).
+- At launch: remove the `noindex` robots meta tag in `index.html`, re-add `CNAME`, set custom domain + HTTPS in Settings → Pages, then point DNS (check where the domain is registered).
